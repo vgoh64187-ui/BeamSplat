@@ -1,0 +1,9 @@
+# Minimal CPU dependencies for pre-release verification scripts:
+numpy==1.26.4
+scipy==1.15.3
+matplotlib==3.10.9
+Pillow>=10.0.0
+
+# Full GPU training stack (used by Stage I/II modules to be released upon acceptance):
+#   pip install torch==2.4.1 torchvision --index-url https://download.pytorch.org/whl/cu124
+#   pip install gsplat==1.5.3 opencv-python==4.11.0.86

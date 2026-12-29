@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this code, benchmark, or manifests, please cite the accompanying manuscript."
+title: "Acoustic-Optical 3D Gaussian Mapping for Underwater Vehicles in Turbid Environments"
+version: "0.9.0-prerelease"
+license: MIT
+authors:
+  - name: "Anonymous Authors (under peer review)"
+repository-code: "https://github.com/vgoh64187-ui/BeamSplat"
+preferred-citation:
+  type: article
+  title: "Acoustic-Optical 3D Gaussian Mapping for Underwater Vehicles in Turbid Environments"
+  journal: "Journal of Ocean Engineering and Science"
+  year: 2026
+  authors:
+    - name: "Anonymous Authors"

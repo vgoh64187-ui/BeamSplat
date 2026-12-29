@@ -1,0 +1,109 @@
+{
+  "sequence": "A",
+  "rows": 92,
+  "train_tracked": 82,
+  "train_total": 82,
+  "test_tracked": 10,
+  "test_total": 10,
+  "missing_train_depth": [
+    21
+  ],
+  "depth_convention_train_only": "optical_axis",
+  "convention_audit": {
+    "optical_axis": {
+      "n": 17217,
+      "median_depth_transfer_error_m": 0.0008912002150291976
+    },
+    "ray_range": {
+      "n": 17218,
+      "median_depth_transfer_error_m": 0.0027939423402258967
+    }
+  },
+  "bundle_adjustment": {
+    "edges": 275,
+    "points": 15125,
+    "median_before_px": 0.19144565813945505,
+    "median_after_px": 0.18113078996213064,
+    "evaluations": 12
+  },
+  "reprojection_median_px": 0.15541924474645744,
+  "reprojection_p90_px": 0.6454263948719674,
+  "independent_validation_n": 3379,
+  "accepted": true,
+  "held_depth_files_opened": 0,
+  "validation_split": "disjoint hashed 8 px target image cells; shared-location descriptor orientations stay together",
+  "held_frames": [
+    4,
+    13,
+    22,
+    31,
+    40,
+    49,
+    58,
+    67,
+    76,
+    85
+  ],
+  "validation_by_view": [
+    {
+      "frame": 4,
+      "pose_fit_candidate_n": 970,
+      "validation_n": 346,
+      "median_px": 0.14471550561136304
+    },
+    {
+      "frame": 13,
+      "pose_fit_candidate_n": 997,
+      "validation_n": 331,
+      "median_px": 0.16693050473935228
+    },
+    {
+      "frame": 22,
+      "pose_fit_candidate_n": 953,
+      "validation_n": 311,
+      "median_px": 0.15854436960430884
+    },
+    {
+      "frame": 31,
+      "pose_fit_candidate_n": 980,
+      "validation_n": 320,
+      "median_px": 0.1514736880128875
+    },
+    {
+      "frame": 40,
+      "pose_fit_candidate_n": 1038,
+      "validation_n": 345,
+      "median_px": 0.1425555280628508
+    },
+    {
+      "frame": 49,
+      "pose_fit_candidate_n": 1023,
+      "validation_n": 329,
+      "median_px": 0.13062650204409346
+    },
+    {
+      "frame": 58,
+      "pose_fit_candidate_n": 1021,
+      "validation_n": 348,
+      "median_px": 0.15574551730500363
+    },
+    {
+      "frame": 67,
+      "pose_fit_candidate_n": 1003,
+      "validation_n": 363,
+      "median_px": 0.2096797453629702
+    },
+    {
+      "frame": 76,
+      "pose_fit_candidate_n": 997,
+      "validation_n": 344,
+      "median_px": 0.1682251264020218
+    },
+    {
+      "frame": 85,
+      "pose_fit_candidate_n": 1042,
+      "validation_n": 342,
+      "median_px": 0.13707761238625066
+    }
+  ]
+}

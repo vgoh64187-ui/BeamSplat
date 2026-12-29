@@ -1,0 +1,22 @@
+{
+  "pose_sha256": "a675075ee0fec6c382563318e3166ffaa714fc5c3f669ec644d2e4faa6f5aac7",
+  "width_height": [
+    484,
+    304
+  ],
+  "training_sparse_samples": 99970,
+  "training_views_with_depth": 81,
+  "held_depth_files_opened": 0,
+  "held_frames": [
+    4,
+    13,
+    22,
+    31,
+    40,
+    49,
+    58,
+    67,
+    76,
+    85
+  ]
+}
